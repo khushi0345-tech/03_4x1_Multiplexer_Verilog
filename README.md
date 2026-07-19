@@ -20,7 +20,7 @@ This project implements a **4-to-1 Multiplexer** using **Verilog HDL**. The desi
 ## 📂 Project Structure
 
 ```
-05_4x1_Multiplexer_Verilog
+03_4x1_Multiplexer_Verilog
 
 ├── multiplexer.v
 ├── multiplexer_tb.v
